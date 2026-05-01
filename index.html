@@ -6,22 +6,29 @@
 <title>免费在线工具箱</title>
 <style>
 * { margin: 0; padding: 0; box-sizing: border-box; }
-body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); min-height: 100vh; display: flex; align-items: center; justify-content: center; }
-.container { background: white; border-radius: 20px; padding: 40px; max-width: 500px; width: 90%; box-shadow: 0 20px 60px rgba(0,0,0,0.3); text-align: center; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 20px; }
+.container { background: white; border-radius: 20px; padding: 40px; max-width: 500px; width: 100%; box-shadow: 0 20px 60px rgba(0,0,0,0.3); text-align: center; }
 h1 { color: #333; margin-bottom: 10px; font-size: 28px; }
 .sub { color: #666; margin-bottom: 30px; font-size: 14px; }
-.tools { display: flex; flex-direction: column; gap: 15px; }
+.tools { display: flex; flex-direction: column; gap: 15px; margin-bottom: 30px; }
 .tool { display: block; padding: 20px; background: linear-gradient(135deg, #667eea22 0%, #764ba222 100%); border-radius: 12px; text-decoration: none; color: #333; transition: transform 0.2s, box-shadow 0.2s; }
 .tool:hover { transform: translateY(-3px); box-shadow: 0 10px 30px rgba(102,126,234,0.3); }
 .tool h2 { font-size: 18px; margin-bottom: 5px; }
 .tool p { font-size: 13px; color: #666; }
-.footer { margin-top: 25px; color: #999; font-size: 12px; }
+.divider { border-top: 1px dashed #ddd; margin: 25px 0; }
+.support h3 { color: #333; font-size: 16px; margin-bottom: 15px; }
+.support p { color: #666; font-size: 13px; margin-bottom: 15px; }
+.qr-wrapper { display: inline-block; padding: 10px; background: white; border: 2px solid #eee; border-radius: 10px; }
+.qr-wrapper img { width: 150px; height: auto; display: block; }
+.price { font-size: 20px; color: #e85555; font-weight: bold; margin: 10px 0; }
+.footer { margin-top: 20px; color: #999; font-size: 12px; }
 </style>
 </head>
 <body>
 <div class="container">
 <h1>🛠 免费在线工具箱</h1>
 <p class="sub">无需下载，即用即走，完全免费</p>
+
 <div class="tools">
 <a class="tool" href="tools/%E8%AF%81%E4%BB%B6%E7%85%A7%E6%8D%A2%E5%BA%95%E8%89%B2/index.html">
 <h2>📷 证件照换底色</h2>
@@ -32,6 +39,18 @@ h1 { color: #333; margin-bottom: 10px; font-size: 28px; }
 <p>智能移除图片中的水印和不需要的内容</p>
 </a>
 </div>
+
+<div class="divider"></div>
+
+<div class="support">
+<h3>☕ 支持一下</h3>
+<p>工具完全免费，如果对你有帮助<br>欢迎扫码打赏，金额随意~</p>
+<div class="qr-wrapper">
+<img src="payment-qr.jpg" alt="收款码">
+</div>
+<p class="price">¥任意金额</p>
+</div>
+
 <p class="footer">更多工具持续更新中...</p>
 </div>
 </body>
